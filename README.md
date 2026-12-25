@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/aijacob/sellfirst/actions/workflows/ci.yml"><img src="https://github.com/aijacob/sellfirst/actions/workflows/ci.yml/badge.svg" alt="ci"></a>
+  <a href="https://www.npmjs.com/package/sellfirst"><img src="https://img.shields.io/npm/v/sellfirst?color=17211b" alt="npm version"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-17211b" alt="license: MIT"></a>
   <img src="https://img.shields.io/badge/node-20%2B-17211b" alt="node 20 or newer">
   <img src="https://img.shields.io/badge/dependencies-0-0d5f27" alt="zero dependencies">
@@ -65,7 +66,7 @@ In Claude on the web or desktop, download `sellfirst.skill` from the [latest rel
 From the command line, with no agent:
 
 ```
-npx github:aijacob/sellfirst help
+npx sellfirst help
 ```
 
 Then talk to your agent the way you already do:
