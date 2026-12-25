@@ -1,0 +1,77 @@
+{
+  "format": "sellfirst-ledger",
+  "version": 1,
+  "events": [
+    {
+      "seq": 1,
+      "ts": "2026-11-04T08:00:00.000Z",
+      "type": "init",
+      "data": {
+        "name": "Platewise",
+        "owner": null,
+        "currency": "$"
+      },
+      "prev": "genesis",
+      "hash": "3cda623e66c3b8e1df683c75dda627b3e72fdb213ba2d71a4dd30fa7a0a34329"
+    },
+    {
+      "seq": 2,
+      "ts": "2026-11-04T08:10:00.000Z",
+      "type": "claim",
+      "data": {
+        "customer": "Independent gym owners in the UAE",
+        "problem": "lose members who ask for nutrition help they cannot give",
+        "alternative": "sending them to outside nutritionists",
+        "offer": "branded weekly meal plans they can resell to members",
+        "price": "$149 a month per gym",
+        "channel": "paid social ads aimed at gym owners"
+      },
+      "prev": "3cda623e66c3b8e1df683c75dda627b3e72fdb213ba2d71a4dd30fa7a0a34329",
+      "hash": "3f192e23b9212f2600c331d5b08b9496755c55f3fabe33b161dfbeafeba0d2d3"
+    },
+    {
+      "seq": 3,
+      "ts": "2026-11-05T08:30:00.000Z",
+      "type": "lock",
+      "data": {
+        "id": "smoke-1",
+        "type": "page",
+        "rung": "E3",
+        "hypothesis": "Gym owners who click a paid social ad will join the early access list at $149 a month.",
+        "unit": "a unique visitor arriving from the ad set aimed at gym owners in the UAE",
+        "success": "submitted the early access form with a work email",
+        "deadline": "2026-11-19",
+        "deadlineAt": "2026-11-19T23:59:59.999Z",
+        "budget": 450,
+        "rationale": "sellfirst math, cost route: at $2.80 a click, 0.47% of visitors must end up paying. Pass assumes 8% of signups become customers, kill assumes 20%.",
+        "kind": "rate",
+        "kill": 0.023700000000000002,
+        "pass": 0.0592,
+        "alpha": 0.05,
+        "minSample": 129,
+        "plan": {
+          "planned": 129,
+          "alpha": 0.05,
+          "falsePass": 0.012110901451195505,
+          "falseKill": 0.04913248062288143,
+          "underpowered": false
+        }
+      },
+      "prev": "3f192e23b9212f2600c331d5b08b9496755c55f3fabe33b161dfbeafeba0d2d3",
+      "hash": "31981ea31725ad93043a9ad4a86c8c50fc6d52c962048e4af1d35b410b926506"
+    },
+    {
+      "seq": 4,
+      "ts": "2026-11-13T17:00:00.000Z",
+      "type": "record",
+      "data": {
+        "id": "smoke-1",
+        "n": 141,
+        "x": 3,
+        "spend": 394.8
+      },
+      "prev": "31981ea31725ad93043a9ad4a86c8c50fc6d52c962048e4af1d35b410b926506",
+      "hash": "458b4c22691f0926a532dcdf6f2c4401422707bce0ecef09fdd191ea43a9a405"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: If you use sellfirst in your work, please cite it.
+title: "sellfirst: validate a startup idea before you build it"
+abstract: >-
+  An open-source agent skill and command line tool that pre-registers demand
+  tests for startup ideas, with pass and kill lines from the founder's own
+  numbers and exact binomial statistics.
+type: software
+authors:
+  - given-names: Athul Iyju
+    family-names: Jacob
+version: 1.0.0
+date-released: 2026-12-25
+license: MIT
+repository-code: https://github.com/aijacob/sellfirst
+keywords:
+  - startup idea validation
+  - smoke test
+  - customer discovery
+  - pre-registration

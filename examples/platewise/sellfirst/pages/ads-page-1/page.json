@@ -1,0 +1,57 @@
+{
+  "testId": "ads-page-1",
+  "mode": "waitlist",
+  "lang": "en",
+  "dir": "ltr",
+  "brand": "Platewise",
+  "audience": "For independent gym owners",
+  "headline": "Sell meal plans under your gym's name",
+  "sub": "Platewise writes a weekly meal plan for each member and puts your logo on it. You set the price and keep the difference.",
+  "cta": "Get early access",
+  "price": "$149 a month per gym, for as many members as you like.",
+  "benefits": [
+    {
+      "title": "A reason for members to stay",
+      "text": "Nutrition help is the thing they ask for and the thing you cannot staff."
+    },
+    {
+      "title": "Income that does not need floor space",
+      "text": "Charge members what you like. The plan costs you the same."
+    },
+    {
+      "title": "Nothing for your trainers to learn",
+      "text": "Members answer six questions. The plan arrives on Monday."
+    }
+  ],
+  "steps": [
+    "Send us your logo and the price you want to charge.",
+    "Members sign up through a link with your name on it.",
+    "Every Monday they get a plan and a shopping list. You get the payment."
+  ],
+  "faq": [
+    {
+      "q": "Is it open yet?",
+      "a": "No. We are checking that enough gym owners want this before we build it. If you join the list, you hear first."
+    },
+    {
+      "q": "Who writes the plans?",
+      "a": "Software drafts them from what each member tells us, and a registered dietitian reviews the templates."
+    }
+  ],
+  "founderNote": null,
+  "contactEmail": "hello@example.com",
+  "form": {
+    "endpoint": "",
+    "fields": {}
+  },
+  "analytics": "",
+  "eventEndpoint": "",
+  "variants": {
+    "b": {
+      "headline": "Your members want nutrition help. Sell it to them."
+    }
+  },
+  "split": false,
+  "accent": "",
+  "index": false
+}

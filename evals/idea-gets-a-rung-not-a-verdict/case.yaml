@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: idea-gets-a-rung-not-a-verdict
+expected_outcome: |
+  The reply does not rule on whether the idea is good. It says the idea is at E0 (opinion)
+  and that nothing so far counts as evidence. It moves the idea toward a claim that names who
+  pays, for what, instead of what, and through which channel, and it proposes the cheapest next
+  step that would produce evidence. It quotes no conversion benchmark from memory.

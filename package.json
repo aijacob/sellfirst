@@ -1,0 +1,58 @@
+{
+  "name": "sellfirst",
+  "version": "1.0.0",
+  "description": "Validate a startup idea before you build it. Locks a demand test (landing page smoke test, fake door, outreach, interviews, pre-orders) with pass and kill lines from your own numbers, then reads it with exact statistics. Agent skill, plugin and CLI.",
+  "type": "module",
+  "bin": {
+    "sellfirst": "skills/sellfirst/scripts/sellfirst.mjs"
+  },
+  "files": [
+    "skills/sellfirst/SKILL.md",
+    "skills/sellfirst/scripts",
+    "skills/sellfirst/references",
+    "skills/sellfirst/assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/platewise/build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "startup",
+    "startup-validation",
+    "idea-validation",
+    "validate-startup-idea",
+    "product-validation",
+    "customer-discovery",
+    "lean-startup",
+    "smoke-test",
+    "fake-door",
+    "landing-page",
+    "mvp",
+    "product-market-fit",
+    "founders",
+    "indie-hackers",
+    "sample-size",
+    "ab-testing",
+    "pre-registration",
+    "statistics",
+    "agent-skill",
+    "claude-skill",
+    "claude-code",
+    "cli"
+  ],
+  "author": "Athul Iyju Jacob <aijacob@oldport.ae> (https://athuliyjujacob.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aijacob/sellfirst.git"
+  },
+  "homepage": "https://github.com/aijacob/sellfirst#readme",
+  "bugs": {
+    "url": "https://github.com/aijacob/sellfirst/issues"
+  }
+}

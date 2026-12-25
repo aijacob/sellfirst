@@ -1,0 +1,15 @@
+{
+  "name": "sellfirst",
+  "description": "sellfirst: startup idea validation before you build",
+  "owner": {
+    "name": "Athul Iyju Jacob",
+    "url": "https://github.com/aijacob"
+  },
+  "plugins": [
+    {
+      "name": "sellfirst",
+      "source": "./",
+      "description": "Validate a startup idea before you build it. Locks a demand test (landing page smoke test, fake door, outreach, interviews, pre-orders) with pass and kill lines from your own numbers, then reads it with exact statistics."
+    }
+  ]
+}

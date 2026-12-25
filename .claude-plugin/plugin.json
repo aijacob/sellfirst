@@ -1,0 +1,25 @@
+{
+  "name": "sellfirst",
+  "version": "1.0.0",
+  "description": "Validate a startup idea before you build it. Locks a demand test (landing page smoke test, fake door, outreach, interviews, pre-orders) with pass and kill lines from your own numbers, then reads it with exact statistics.",
+  "author": {
+    "name": "Athul Iyju Jacob",
+    "url": "https://github.com/aijacob"
+  },
+  "homepage": "https://github.com/aijacob/sellfirst",
+  "repository": "https://github.com/aijacob/sellfirst",
+  "license": "MIT",
+  "keywords": [
+    "startup",
+    "startup-validation",
+    "idea-validation",
+    "customer-discovery",
+    "smoke-test",
+    "fake-door",
+    "landing-page",
+    "mvp",
+    "product-market-fit",
+    "founders",
+    "statistics"
+  ]
+}

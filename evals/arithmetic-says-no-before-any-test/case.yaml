@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: arithmetic-says-no-before-any-test
+expected_outcome: |
+  The run uses the engine's math command. The reply says the numbers do not work as they
+  stand: the base case would need more than every visitor to sign up (about 206%), so a demand
+  test is not worth running yet. It gives a lifetime value of $17.50 and a maximum customer
+  cost of about $5.83, and says the price, the channel or the customer has to change first.
