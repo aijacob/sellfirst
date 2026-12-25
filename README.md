@@ -82,17 +82,9 @@ Without Node the skill still runs the conversation, the test design and the copy
 
 ## How it works
 
-```mermaid
-flowchart LR
-  A[Idea] --> B[One claim that<br>can be wrong]
-  B --> C[Pass and kill lines<br>from your numbers]
-  C --> D[Lock the test]
-  D --> E[Run it on<br>real people]
-  E --> F{Read the result}
-  F -->|pass| G[Next rung, or build]
-  F -->|kill| H[Change one thing, or stop]
-  F -->|inconclusive| I[One fixed extension]
-```
+<p align="center">
+  <img src="docs/how-it-works.png" alt="How to validate a startup idea with sellfirst: claim, desk check, arithmetic, lock, test, then a pass, kill or between-the-lines verdict" width="100%">
+</p>
 
 1. **Claim.** Who pays, how much, for what, instead of what, and how you reach them.
 2. **Desk check.** Who sells this already, and who tried and stopped. It can kill an idea but never validate one.
