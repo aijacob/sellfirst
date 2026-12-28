@@ -2,6 +2,10 @@
 
 All notable changes to sellfirst are listed here. Versions follow [semantic versioning](https://semver.org).
 
+## Unreleased
+
+- The license is now Apache 2.0 instead of MIT, with a NOTICE file that credits Athul Iyju Jacob. Versions already released stay under MIT.
+
 ## 1.0.0 - 2026-12-25
 
 First release.

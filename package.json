@@ -12,7 +12,8 @@
     "skills/sellfirst/references",
     "skills/sellfirst/assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "NOTICE"
   ],
   "scripts": {
     "test": "node --test",
@@ -46,7 +47,7 @@
     "cli"
   ],
   "author": "Athul Iyju Jacob <aijacob@oldport.ae> (https://athuliyjujacob.com)",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/aijacob/sellfirst.git"
