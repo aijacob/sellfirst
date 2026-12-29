@@ -1,7 +1,7 @@
 ---
 name: sellfirst
 description: Validate a startup, product or feature idea with real market evidence before building it. Turns the idea into a falsifiable claim, sets pass and kill lines from the founder's own numbers, locks the test before any data exists, builds the smoke-test page, outreach or interview kit, and reads results with exact statistics. Use when someone asks if an idea is good, whether people would pay, how to test demand (landing page, fake door, waitlist, pre-orders, interviews), whether a signup or conversion rate is enough, or whether to kill, pivot or continue. Also use when someone starts building a new product to sell and nothing shows anyone wants it yet.
-license: MIT
+license: Apache-2.0
 compatibility: The engine needs Node.js 20 or newer. It has no dependencies and makes no network calls. Desk research uses web search when the agent has it.
 metadata:
   author: Athul Iyju Jacob

@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/aijacob/sellfirst/actions/workflows/ci.yml"><img src="https://github.com/aijacob/sellfirst/actions/workflows/ci.yml/badge.svg" alt="ci"></a>
   <a href="https://www.npmjs.com/package/sellfirst"><img src="https://img.shields.io/npm/v/sellfirst?color=17211b" alt="npm version"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-17211b" alt="license: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-17211b" alt="license: Apache 2.0"></a>
   <img src="https://img.shields.io/badge/node-20%2B-17211b" alt="node 20 or newer">
   <img src="https://img.shields.io/badge/dependencies-0-0d5f27" alt="zero dependencies">
   <img src="https://img.shields.io/badge/agent-skill-0d5f27" alt="agent skill">
@@ -44,7 +44,7 @@ AI will build your idea in a weekend, and it will tell you the idea is great whi
 | What you get | A pass, kill or inconclusive verdict, an evidence report and a tamper-evident ledger |
 | Works with | Claude, Claude Code, any agent that reads Agent Skills, or your terminal |
 | Needs | Node.js 20 or newer. No dependencies, no account, no network calls from the engine |
-| Price | Free, MIT licensed |
+| Price | Free, Apache 2.0 licensed |
 
 ## Quick start
 
@@ -367,4 +367,10 @@ Built by [Athul Iyju Jacob](https://athuliyjujacob.com), a marketing lead and in
 
 ## License
 
-MIT, see [LICENSE](LICENSE). The report embeds the Besley typeface, which is licensed under the [SIL Open Font License 1.1](skills/sellfirst/assets/fonts/OFL.txt).
+Apache 2.0, see [LICENSE](LICENSE). The report embeds the Besley typeface, which is licensed under the [SIL Open Font License 1.1](skills/sellfirst/assets/fonts/OFL.txt).
+
+**Using sellfirst in your own project?** If you share it or something built on it, keep the [NOTICE](https://github.com/aijacob/sellfirst/blob/main/NOTICE) file with it, as the license asks. A visible credit is optional and always welcome:
+
+```md
+[![Made with sellfirst](https://img.shields.io/badge/made_with-sellfirst-17211b)](https://github.com/aijacob/sellfirst)
+```
